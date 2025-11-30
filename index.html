@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+ <html> 
+ <head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</style>
+ </head>
+
+<body>
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+    <h2>PRESENTACIÓN DEL LIBRO</h2>
+
+    <!-- SECCIÓN 1 -->
+    <button class="accordion-btn">Carátula del libro</button>
+    <div class="accordion-content">
+        <img src="imagenes/1.jpg" alt="libro Atrapados" width="300" height="300">
+        <p>Refleja un espejo roto que representa fragilidad, debilidad y dependencia sin salida.</p>
+    </div>
+
+    <!-- SECCIÓN 2 -->
+    <button class="accordion-btn">Título y subtítulo</button>
+    <div class="accordion-content">
+        <p>Refleja la obsesión de la humanidad por la dependencia de un aparato día tras día.</p>
+    </div>
+
+    <!-- SECCIÓN 3 -->
+    <button class="accordion-btn">Biografía: Nicholas Carr</button>
+    <div class="accordion-content">
+        <img src="imagenes/2.jpg" alt="Nicholas Carr" width="350" height="300">
+        <p>Es un escritor especializado en tecnología, empresa y cultura. 
+           Es miembro del comité editorial de la Enciclopedia Británica.</p>
+    </div>
+
+    <!-- SECCIÓN 4 -->
+    <button class="accordion-btn">Información de la editorial</button>
+    <div class="accordion-content">
+        <p>La editorial Taurus se fundó en 1954 en Madrid, España.</p>
+        <p>Es un referente en ensayos de pensamiento, historia y biografías, parte de Penguin Random House.</p>
+        <img src="imagenes/3.png" alt="Editorial Taurus" width="200" height="200">
+    </div>
+
+</div>
+</main>
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body> 
+ </html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atrapados - Capítulo 2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Libro Atrapados Nicholas Carr</h1>
+    <nav class="navegation">
+        <ul>
+            <li><a href="index.html">Presentación del libro</a></li>
+            <li><a href="introduccion.html">Introducción</a></li>
+
+            <!-- SUBMENÚ -->
+            <li>
+                <a href="desarrollo.html">Desarrollo del libro</a>
+                <ul>
+                    <li><a href="capitulo1.html">capitulo 1</a></li>
+                    <li><a href="capitulo2.html">capitulo 2</a></li>
+                    <li><a href="capitulo3.html">capitulo 3</a></li>
+                    <li><a href="capitulo4.html">capitulo 4</a></li>
+                    <li><a href="capitulo5.html">capitulo 5</a></li>
+                    <li><a href="capitulo6.html">capitulo 6</a></li>
+                    <li><a href="capitulo7.html">capitulo 7</a></li>
+                    <li><a href="capitulo8.html">capitulo 8</a></li>
+                    <li><a href="capitulo9.html">capitulo 9</a></li>
+                    <li><a href="capitulo10.html">capitulo 10</a></li>
+                    <li><a href="personajes.html">Personajes que destaca</a></li>
+                </ul>
+            </li>
+
+            <li><a href="conceptos.html">Conceptos claves</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones</a></li>
+            <li><a href="conclusiones.html">Conclusiones</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="content-box">
+        <h2>El robot en la puerta</h2>
+
+        <!-- Acordeón: Resumen -->
+        <button class="accordion-btn">Resumen</button>
+        <div class="accordion-content">
+            <p>Analiza el impacto económico de la automatización y su relación con la pérdida de empleos. Carr revisa investigaciones que muestran cómo el desarrollo tecnológico está desplazando a trabajadores en diversos sectores.</p>
+            <p>Plantea la idea de “desempleo tecnológico”, donde la innovación avanza más rápido que la capacidad humana para adaptarse.</p>
+        </div>
+
+        <!-- Acordeón: Idea principal -->
+        <button class="accordion-btn">Idea principal</button>
+        <div class="accordion-content">
+            <p>La automatización amenaza con reemplazar empleos, provocando desigualdad y desempleo tecnológico.</p>
+        </div>
+
+        <!-- Acordeón: Ejemplo -->
+        <button class="accordion-btn">Ejemplo</button>
+        <div class="accordion-content">
+            <p>Carr menciona estudios económicos que muestran cómo algoritmos y robots realizan tareas que antes eran exclusivas de trabajadores humanos en fábricas y oficinas.</p>
+        </div>
+
+        <!-- Acordeón: Enseñanza -->
+        <button class="accordion-btn">Enseñanza</button>
+        <div class="accordion-content">
+            <p>Debemos prepararnos para un futuro laboral donde la creatividad, el juicio y las habilidades humanas sean lo más valioso.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            content.style.display =
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>

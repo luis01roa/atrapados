@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atrapados - Capítulo 3</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Libro Atrapados Nicholas Carr</h1>
+    <nav class="navegation">
+        <ul>
+            <li><a href="index.html">Presentación del libro</a></li>
+            <li><a href="introduccion.html">Introducción</a></li>
+
+            <!-- SUBMENÚ -->
+            <li>
+                <a href="desarrollo.html">Desarrollo del libro</a>
+                <ul>
+                    <li><a href="capitulo1.html">capitulo 1</a></li>
+                    <li><a href="capitulo2.html">capitulo 2</a></li>
+                    <li><a href="capitulo3.html">capitulo 3</a></li>
+                    <li><a href="capitulo4.html">capitulo 4</a></li>
+                    <li><a href="capitulo5.html">capitulo 5</a></li>
+                    <li><a href="capitulo6.html">capitulo 6</a></li>
+                    <li><a href="capitulo7.html">capitulo 7</a></li>
+                    <li><a href="capitulo8.html">capitulo 8</a></li>
+                    <li><a href="capitulo9.html">capitulo 9</a></li>
+                    <li><a href="capitulo10.html">capitulo 10</a></li>
+                    <li><a href="personajes.html">Personajes que destaca</a></li>
+                </ul>
+            </li>
+
+            <li><a href="conceptos.html">Conceptos claves</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones</a></li>
+            <li><a href="conclusiones.html">Conclusiones</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="content-box">
+        <h2>Con el piloto automático encendido</h2>
+
+        <!-- Acordeón: Resumen -->
+        <button class="accordion-btn">Resumen</button>
+        <div class="accordion-content">
+            <p>Se enfoca en la aviación como el ejemplo perfecto de la paradoja del piloto automático: cuanto más dependen los pilotos de sistemas automáticos, menos hábiles se vuelven. Carr menciona incidentes donde la falta de destreza manual y de comprensión profunda del sistema condujo a accidentes.</p>
+            <p>Destaca el “efecto de compensación”: el rendimiento humano disminuye cuando la automatización aumenta.</p>
+        </div>
+
+        <!-- Acordeón: Idea principal -->
+        <button class="accordion-btn">Idea principal</button>
+        <div class="accordion-content">
+            <p>La automatización aumenta la seguridad, pero disminuye la habilidad humana cuando más se necesita.</p>
+        </div>
+
+        <!-- Acordeón: Ejemplo -->
+        <button class="accordion-btn">Ejemplo</button>
+        <div class="accordion-content">
+            <p>Accidentes aéreos donde los pilotos no pudieron recuperar el control porque habían perdido práctica en volar manualmente.</p>
+        </div>
+
+        <!-- Acordeón: Enseñanza -->
+        <button class="accordion-btn">Enseñanza</button>
+        <div class="accordion-content">
+            <p>La seguridad real no consiste solo en automatizar, sino en mantener activas nuestras capacidades.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            content.style.display =
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>

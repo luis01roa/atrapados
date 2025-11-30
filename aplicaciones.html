@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atrapadods</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Libro Atrapados Nicholas Carr</h1>
+    <nav class="navegation">
+        <ul>
+            <li><a href="index.html">Presentación del libro</a></li>
+            <li><a href="introduccion.html">Introducción</a></li>
+
+            <!-- SUBMENÚ -->
+            <li>
+                <a href="desarrollo.html">Desarrollo del libro</a>
+                <ul>
+                    <li><a href="capitulo1.html">capitulo 1</a></li>
+                    <li><a href="capitulo2.html">capitulo 2</a></li>
+                    <li><a href="capitulo3.html">capitulo 3</a></li>
+                    <li><a href="capitulo4.html">capitulo 4</a></li>
+                    <li><a href="capitulo5.html">capitulo 5</a></li>
+                    <li><a href="capitulo6.html">capitulo 6</a></li>
+                    <li><a href="capitulo7.html">capitulo 7</a></li>
+                    <li><a href="capitulo8.html">capitulo 8</a></li>
+                    <li><a href="capitulo9.html">capitulo 9</a></li>
+                    <li><a href="capitulo10.html">capitulo 10</a></li>
+                    <li><a href="personajes.html">Personajes que destaca</a></li>
+                </ul>
+            </li>
+
+            <li><a href="conceptos.html">Conceptos claves</a></li>
+            <li><a href="aplicaciones.html">Aplicaciones</a></li>
+            <li><a href="conclusiones.html">Conclusiones</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<div class="content-box">
+    <h2>APLICACIONES</h2>
+
+    <!-- Acordeón 1 -->
+    <button class="accordion-btn">Coches autónomos (Google / Waymo)</button>
+    <div class="accordion-content">
+        <p>Ejemplo de cómo la automatización extrema permite viajar sin esfuerzo, pero reduce la capacidad humana de conducir, reaccionar y decidir.</p>
+        <p>Carr explica que cuando un sistema “lo hace todo”, el conductor humano deja de practicar habilidades esenciales como:</p>
+        <ul>
+            <li>control del vehículo</li>
+            <li>percepción del entorno</li>
+            <li>reacción ante imprevistos</li>
+        </ul>
+        <p>Además, surge el “modo pasajero”: estar presente, pero sin participar.</p>
+        <h4>Relación con el libro</h4>
+        <p>Cuanto más inteligente es la máquina, más tonto se vuelve el operador.</p>
+        <img src="imagenes/4.jpg" width="250" height="250">
+    </div>
+
+    <!-- Acordeón 2 -->
+    <button class="accordion-btn">Piloto automático en la aviación</button>
+    <div class="accordion-content">
+        <p>La aviación moderna funciona con automatización casi total, lo cual incrementa la seguridad, pero también reduce habilidades humanas.</p>
+        <ul>
+            <li>Disminuye la pericia manual</li>
+            <li>Dificulta retomar el control en emergencias</li>
+            <li>Convierte al piloto en supervisor de pantallas</li>
+        </ul>
+        <h4>Relación con el libro</h4>
+        <p>La automatización protege… hasta que falla. Y en ese momento solo queda el humano entrenado.</p>
+        <img src="imagenes/5.jpg" width="250" height="250">
+    </div>
+
+    <!-- Acordeón 3 -->
+    <button class="accordion-btn">Software médico (diagnósticos asistidos)</button>
+    <div class="accordion-content">
+        <p>Los sistemas médicos modernos ofrecen diagnósticos, análisis de datos y protocolos automáticos.</p>
+        <p>Pero también pueden debilitar:</p>
+        <ul>
+            <li>la observación clínica</li>
+            <li>el juicio profesional</li>
+            <li>la intuición del médico</li>
+        </ul>
+        <h4>Relación con el libro</h4>
+        <p>La automatización transforma profesiones completas, debilitando la maestría.</p>
+        <img src="imagenes/6.png" width="250" height="250">
+    </div>
+
+    <!-- Acordeón 4 -->
+    <button class="accordion-btn">Redes sociales y aplicaciones</button>
+    <div class="accordion-content">
+        <p>Están diseñadas para captar atención, predecir comportamientos y automatizar decisiones.</p>
+        <p>Carr explica que convierten a las personas en “drones internos” guiados por algoritmos.</p>
+        <h4>Relación con el libro</h4>
+        <p>No liberan: condicionan y generan dependencia.</p>
+        <img src="imagenes/7.jpg" width="250" height="250">
+    </div>
+
+    <!-- Acordeón 5 -->
+    <button class="accordion-btn">Entornos laborales automatizados</button>
+    <div class="accordion-content">
+        <p>La automatización convierte trabajos complejos en tareas de supervisión.</p>
+        <ul>
+            <li>el trabajador pierde autonomía</li>
+            <li>se debilita el juicio propio</li>
+            <li>el trabajo se vuelve mecánico</li>
+        </ul>
+        <h4>Relación con el libro</h4>
+        <p>El valor humano del trabajo se reduce cuando depende totalmente del software.</p>
+        <img src="imagenes/8.jpg" width="250" height="250">
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            content.style.display =
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>

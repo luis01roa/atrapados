@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html> 
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>PREGUNTAS</h2>
+
+    <!-- PREGUNTA 1 -->
+    <button class="accordion-btn">¿Estamos usando la tecnología para liberarnos o nos está volviendo dependientes?</button>
+    <div class="accordion-content">
+        <p>La pregunta invita a reflexionar sobre si la tecnología amplía nuestra autonomía o si nos hace cada vez más pasivos.</p>
+    </div>
+
+    <!-- PREGUNTA 2 -->
+    <button class="accordion-btn">¿Hasta qué punto las tecnologías digitales amplían o limitan nuestra libertad?</button>
+    <div class="accordion-content">
+        <p>Plantea cómo la tecnología influye sobre nuestras decisiones, comportamientos y posibilidades de elección.</p>
+    </div>
+
+    <!-- PREGUNTA 3 -->
+    <button class="accordion-btn">¿Estamos usando la automatización para liberarnos del trabajo o para depender más de las máquinas?</button>
+    <div class="accordion-content">
+        <p>Explora si la automatización nos permite desarrollarnos o si nos hace menos capaces y más dependientes.</p>
+    </div>
+
+    <!-- PREGUNTA 4 -->
+    <button class="accordion-btn">¿Cómo equilibrar la innovación tecnológica con el desarrollo humano y ético?</button>
+    <div class="accordion-content">
+        <p>Propone pensar en cómo integrar el avance tecnológico manteniendo valores éticos y crecimiento humano.</p>
+    </div>
+
+    <!-- PREGUNTA 5 -->
+    <button class="accordion-btn">¿Qué habilidades corremos el riesgo de perder al depender de la inteligencia artificial?</button>
+    <div class="accordion-content">
+        <p>Invita a cuestionar qué capacidades cognitivas o profesionales se debilitan cuando delegamos todo a sistemas automáticos.</p>
+    </div>
+
+    <!-- PREGUNTA 6 -->
+    <button class="accordion-btn">¿Debería la educación formar más en pensamiento crítico que en uso técnico?</button>
+    <div class="accordion-content">
+        <p>Reflexiona sobre qué competencias son esenciales en un mundo donde la tecnología hace cada vez más tareas por nosotros.</p>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body> 
+</html>

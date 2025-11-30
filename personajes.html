@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html> 
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</style>
+</head>
+
+<body>
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>Personajes que destaca</h2>
+    <p>Algunos de los personajes que más destaca en cada capítulo son:</p>
+
+<!-- CAP 1 -->
+<button class="accordion-btn">Capítulo 1 – “Pasajeros”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Nicholas Carr (autor/narrador).<br>
+       Ingenieros de Google involucrados en automatización.<br>
+       Conductores que confían en sistemas automáticos.</p>
+</div>
+
+<!-- CAP 2 -->
+<button class="accordion-btn">Capítulo 2 – “El robot en la puerta”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Robert H. Macmillan (ingeniero británico).<br>
+       Karl Marx (su análisis sobre el trabajo).<br>
+       Leslie Illingworth (caricaturista de Punch).</p>
+</div>
+
+<!-- CAP 3 -->
+<button class="accordion-btn">Capítulo 3 – “Con el piloto automático encendido”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Pilotos de aviación comercial.<br>
+       Frank Levy y Richard Murnane (economistas).<br>
+       Especialistas en seguridad aérea.</p>
+</div>
+
+<!-- CAP 4 -->
+<button class="accordion-btn">Capítulo 4 – “El efecto degenerativo”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Herbert Simon (científico cognitivo).<br>
+       Norbert Wiener (padre de la cibernética).<br>
+       Investigadores en comportamiento humano–máquina.</p>
+</div>
+
+<!-- INTERLUDIO -->
+<button class="accordion-btn">Interludio – “Con ratones bailarines”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Robert Yerkes (psicólogo experimental).<br>
+       Ratones de laboratorio utilizados en experimentos.</p>
+</div>
+
+<!-- CAP 5 -->
+<button class="accordion-btn">Capítulo 5 – “El ordenador administrativo”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Administradores y gerentes dependientes de software.<br>
+       Adam Smith y Frederick Taylor (referencias históricas).<br>
+       Henry Ford (modelo de automatización industrial).</p>
+</div>
+
+<!-- CAP 6 -->
+<button class="accordion-btn">Capítulo 6 – “Mundo y pantalla”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Vannevar Bush (visionario tecnológico).<br>
+       Alan Turing (pionero computacional).<br>
+       Steve Jobs (revolución de interfaces digitales).</p>
+</div>
+
+<!-- CAP 7 -->
+<button class="accordion-btn">Capítulo 7 – “Automatización para las personas”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Diseñadores de software centrado en el usuario.<br>
+       Ingenieros que buscan la “automatización colaborativa”.<br>
+       Nicholas Carr como analista crítico.</p>
+</div>
+
+<!-- CAP 8 -->
+<button class="accordion-btn">Capítulo 8 – “Tu dron interno”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Usuarios comunes de automatización cotidiana.<br>
+       Médicos, pilotos y profesionales automatizados.<br>
+       Nicholas Carr como observador.</p>
+</div>
+
+<!-- CAP 9 -->
+<button class="accordion-btn">Capítulo 9 – “El amor que pone orden en el cenagal”</button>
+<div class="accordion-content">
+    <p><strong>Personajes principales:</strong></p>
+    <p>Nicholas Carr como voz reflexiva final.<br>
+       La humanidad como protagonista del dilema tecnológico.<br>
+       Pensadores que inspiran la reconexión con el trabajo significativo.</p>
+</div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body> 
+</html>

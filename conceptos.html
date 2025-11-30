@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>CONCEPTOS CLAVES</h2>
+
+    <!-- CONCEPTO 1 -->
+    <button class="accordion-btn">Automatización</button>
+    <div class="accordion-content">
+        <p>Proceso mediante el cual las máquinas, algoritmos o sistemas digitales realizan tareas que antes eran ejecutadas por humanos.</p>
+        <p>Carr explica que no solo sustituye esfuerzo físico, sino también percepción, juicio, concentración y toma de decisiones.</p>
+        <p>A mayor automatización, mayor comodidad… pero también mayor pérdida de habilidad.</p>
+        <p>Es la base del “efecto degenerativo” del que habla el libro.</p>
+    </div>
+
+    <!-- CONCEPTO 2 -->
+    <button class="accordion-btn">Conocimiento tácito</button>
+    <div class="accordion-content">
+        <p>Es el conocimiento práctico que se desarrolla con la experiencia: intuición, habilidad manual, criterio profesional y capacidad de reacción.</p>
+        <p>Carr explica que cuando una máquina hace la tarea por nosotros, ese conocimiento empieza a atrofiarse porque no se practica.</p>
+    </div>
+
+    <!-- CONCEPTO 3 -->
+    <button class="accordion-btn">Alienación tecnológica</button>
+    <div class="accordion-content">
+        <p>Sensación de desconexión del propio trabajo o de la vida diaria por delegar demasiado en las máquinas.</p>
+        <p>Ocurre cuando no participamos activamente, no entendemos el sistema y nos volvemos supervisores pasivos.</p>
+        <p>Se relaciona con la pérdida del sentido de agencia.</p>
+    </div>
+
+    <!-- CONCEPTO 4 -->
+    <button class="accordion-btn">Eficiencia vs. humanidad</button>
+    <div class="accordion-content">
+        <p>La automatización promete rapidez y precisión, pero Carr advierte que:</p>
+        <ul>
+            <li>lo eficiente no siempre es lo más humano,</li>
+            <li>perder esfuerzo implica perder aprendizaje,</li>
+            <li>la comodidad puede convertirnos en “pasajeros”.</li>
+        </ul>
+        <p>El autor defiende que trabajar, pensar y decidir fortalece nuestra humanidad.</p>
+    </div>
+
+    <!-- CONCEPTO 5 -->
+    <button class="accordion-btn">Ética del diseño</button>
+    <div class="accordion-content">
+        <p>Responsabilidad de diseñadores e ingenieros al crear tecnología que impacta la vida humana.</p>
+        <p>Carr sostiene que los sistemas deben:</p>
+        <ul>
+            <li>apoyar la autonomía humana,</li>
+            <li>evitar la dependencia,</li>
+            <li>mantener a las personas activas,</li>
+            <li>reforzar habilidades en vez de reemplazarlas.</li>
+        </ul>
+    </div>
+
+    <!-- CONCEPTO 6 -->
+    <button class="accordion-btn">Flujo (flow)</button>
+    <div class="accordion-content">
+        <p>Concepto de Mihaly Csikszentmihalyi: estado de concentración profunda y disfrute al enfrentar desafíos.</p>
+        <p>Carr afirma que la automatización elimina oportunidades de entrar en flujo, porque reduce la participación activa.</p>
+        <p>Si todo lo hace la máquina, perdemos una de las experiencias humanas más gratificantes.</p>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display =
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>

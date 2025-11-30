@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html> 
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>DESARROLLO DEL LIBRO</h2>
+
+    <!-- ACCORDEÓN 1 -->
+    <button class="accordion-btn">¿Qué encontrarás en el desarrollo?</button>
+    <div class="accordion-content">
+        <p>En esta parte podrás moverte por los diferentes capítulos del libro, encontrando en cada uno un pequeño resumen, la idea principal que se plantea y una enseñanza que nos deja el autor.</p>
+    </div>
+
+    <!-- ACCORDEÓN 2 -->
+    <button class="accordion-btn">Estructura de los capítulos</button>
+    <div class="accordion-content">
+        <p>Cada capítulo contiene:</p>
+        <ul>
+            <li><strong>Resumen:</strong> Explica brevemente de qué trata.</li>
+            <li><strong>Idea principal:</strong> El mensaje central del capítulo.</li>
+            <li><strong>Ejemplo:</strong> Un caso o situación usada por el autor.</li>
+            <li><strong>Enseñanza:</strong> Lo que podemos reflexionar o aplicar.</li>
+        </ul>
+    </div>
+
+    <!-- ACCORDEÓN 3 -->
+    <button class="accordion-btn">Acceso rápido a los capítulos</button>
+    <div class="accordion-content">
+        <p>Da clic en cualquiera para abrir su información detallada:</p>
+        <ul>
+            <li><a href="capitulo1.html">Capítulo 1 – El robot en la puerta</a></li>
+            <li><a href="capitulo2.html">Capítulo 2 – Con el piloto automático encendido</a></li>
+            <li><a href="capitulo3.html">Capítulo 3 – El efecto degenerativo</a></li>
+            <li><a href="capitulo4.html">Capítulo 4</a></li>
+            <li><a href="capitulo5.html">Capítulo 5</a></li>
+            <li><a href="capitulo6.html">Capítulo 6</a></li>
+            <li><a href="capitulo7.html">Capítulo 7</a></li>
+            <li><a href="capitulo8.html">Capítulo 8</a></li>
+            <li><a href="capitulo9.html">Capítulo 9</a></li>
+            <li><a href="capitulo10.html">Capítulo 10</a></li>
+            <li><a href="personajes.html">Personajes que destaca</a></li>
+        </ul>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body> 
+</html>

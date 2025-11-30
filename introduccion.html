@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html> 
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>INTRODUCCIÓN AL LIBRO</h2>
+
+    <!-- SECCIÓN 1 -->
+    <button class="accordion-btn">¿De qué trata el libro?</button>
+    <div class="accordion-content">
+        <p>
+        El libro <strong>Atrapados</strong> de Nicholas Carr analiza el impacto profundo de la automatización 
+        y la tecnología digital en la vida humana. A través de ejemplos históricos, científicos 
+        y cotidianos, Carr muestra cómo las máquinas han comenzado a sustituir tanto tareas 
+        físicas como capacidades mentales.
+        </p>
+    </div>
+
+    <!-- SECCIÓN 2 -->
+    <button class="accordion-btn">La pregunta central del autor</button>
+    <div class="accordion-content">
+        <p>
+        Carr plantea una pregunta esencial: si las máquinas piensan, deciden y actúan por nosotros,
+        ¿qué queda de nuestra humanidad? La automatización promete eficiencia, pero también 
+        debilita habilidades como la memoria, la atención, la creatividad y el juicio.
+        </p>
+    </div>
+
+    <!-- SECCIÓN 3 -->
+    <button class="accordion-btn">El riesgo de la dependencia tecnológica</button>
+    <div class="accordion-content">
+        <p>
+        Según Carr, cuando delegamos demasiado en la tecnología, nos convertimos en 
+        simples supervisores pasivos. Aunque la automatización facilita la vida, también 
+        nos desconecta del proceso de aprender, decidir y crear.
+        </p>
+    </div>
+
+    <!-- SECCIÓN 4 -->
+    <button class="accordion-btn">Reflexión ética y filosófica</button>
+    <div class="accordion-content">
+        <p>
+        El autor no está en contra del progreso tecnológico. Su preocupación es ética: 
+        si cedemos demasiado control a las máquinas, podríamos perder lo que nos define 
+        como seres humanos: el pensamiento crítico, la conciencia y el sentido del propósito.
+        </p>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body> 
+</html>

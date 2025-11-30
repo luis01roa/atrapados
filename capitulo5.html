@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>Interludio: Con ratones bailarines</h2>
+
+    <!-- ACORDEÓN 1 -->
+    <button class="accordion-btn">Resumen</button>
+    <div class="accordion-content">
+        <p>Cuenta la historia de los “ratones bailarines”, utilizados en experimentos del psicólogo Yerkes. 
+        El interludio muestra cómo la ciencia —y la tecnología— pueden centrarse tanto en lo medible que ignoran lo humano. 
+        Es una reflexión sobre cómo la automatización nos lleva a valorar lo fácil de medir, no lo importante.</p>
+    </div>
+
+    <!-- ACORDEÓN 2 -->
+    <button class="accordion-btn">Idea principal</button>
+    <div class="accordion-content">
+        <p>La obsesión con lo medible puede hacernos perder la comprensión profunda de los fenómenos.</p>
+    </div>
+
+    <!-- ACORDEÓN 3 -->
+    <button class="accordion-btn">Ejemplo</button>
+    <div class="accordion-content">
+        <p>Los experimentos con “ratones bailarines” mostraban movimientos extraños, 
+        pero la investigación ignoraba factores más amplios que explicaban el comportamiento.</p>
+    </div>
+
+    <!-- ACORDEÓN 4 -->
+    <button class="accordion-btn">Enseñanza</button>
+    <div class="accordion-content">
+        <p>No todo lo importante se puede medir; comprender requiere más que datos.</p>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display = 
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>

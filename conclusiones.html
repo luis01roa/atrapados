@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Atrapadods</title>
+<link rel="stylesheet" href="css/style.css">
+</style>
+</head>
+
+<body>
+
+<header class="header">
+ <h1>Libro Atrapados Nicholas Carr</h1>
+<nav class="navegation">
+    <ul>
+        <li><a href="index.html">Presentación del libro</a></li>
+        <li><a href="introduccion.html">Introducción</a></li>
+
+        <!-- SUBMENÚ -->
+        <li>
+            <a href="desarrollo.html">Desarrollo del libro</a>
+            <ul>
+                <li><a href="capitulo1.html">capitulo 1</a></li>
+                <li><a href="capitulo2.html">capitulo 2</a></li>
+                <li><a href="capitulo3.html">capitulo 3</a></li>
+                <li><a href="capitulo4.html">capitulo 4</a></li>
+                <li><a href="capitulo5.html">capitulo 5</a></li>
+                <li><a href="capitulo6.html">capitulo 6</a></li>
+                <li><a href="capitulo7.html">capitulo 7</a></li>
+                <li><a href="capitulo8.html">capitulo 8</a></li>
+                <li><a href="capitulo9.html">capitulo 9</a></li>
+                <li><a href="capitulo10.html">capitulo 10</a></li>
+                <li><a href="personajes.html">Personajes que destaca</a></li>
+            </ul>
+        </li>
+        <li><a href="conceptos.html">Conceptos claves</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<div class="content-box">
+
+    <h2>CONCLUSIONES</h2>
+
+    <!-- 1 -->
+    <button class="accordion-btn">La tecnología facilita, pero también debilita lo que no practicamos</button>
+    <div class="accordion-content">
+        <p><strong>Conclusión:</strong> Carr demuestra que cuando dejamos que las máquinas hagan tareas por nosotros,
+        nuestras habilidades —manuales, cognitivas y profesionales— se deterioran lentamente.</p>
+
+        <p><strong>Aplicación para la vida diaria:</strong><br>
+        • No dependas totalmente del GPS.<br>
+        • No uses siempre el corrector.<br>
+        • Practica tareas que la tecnología suele hacer por ti.</p>
+
+        <p><strong>Por qué es importante:</strong><br>
+        Lo que no se practica, se pierde. Mantenernos activos mentalmente nos hace más competentes y seguros.</p>
+    </div>
+
+    <!-- 2 -->
+    <button class="accordion-btn">La comodidad tecnológica puede volvernos pasivos sin darnos cuenta</button>
+    <div class="accordion-content">
+        <p><strong>Conclusión:</strong> La automatización nos convierte en “pasajeros”: presentes, pero sin participar.</p>
+
+        <p><strong>Aplicación para la vida diaria:</strong><br>
+        • No aceptes siempre recomendaciones del algoritmo.<br>
+        • Decide conscientemente qué consumir.<br>
+        • Haz pausas digitales.</p>
+
+        <p><strong>Por qué es importante:</strong><br>
+        Tomar decisiones fortalece criterio, identidad y autodisciplina.</p>
+    </div>
+
+    <!-- 3 -->
+    <button class="accordion-btn">No toda eficiencia es buena: lo rápido no siempre es lo mejor</button>
+    <div class="accordion-content">
+        <p><strong>Conclusión:</strong> Lo eficiente no siempre es lo correcto; la optimización excesiva elimina profundidad.</p>
+
+        <p><strong>Aplicación para la vida diaria:</strong><br>
+        • Conversaciones cara a cara.<br>
+        • Tareas sin prisa.<br>
+        • No buscar atajos para todo.</p>
+
+        <p><strong>Por qué es importante:</strong><br>
+        El valor está en el proceso, no solo en el resultado.</p>
+    </div>
+
+    <!-- 4 -->
+    <button class="accordion-btn">Debemos ser usuarios activos, no consumidores manipulados</button>
+    <div class="accordion-content">
+        <p><strong>Conclusión:</strong> Muchas tecnologías están diseñadas para manipular nuestra atención.</p>
+
+        <p><strong>Aplicación para la vida diaria:</strong><br>
+        • Controla notificaciones.<br>
+        • No abras apps por hábito.<br>
+        • Identifica patrones de adicción.</p>
+
+        <p><strong>Por qué es importante:</strong><br>
+        Quien controla tu atención, controla tus decisiones.</p>
+    </div>
+
+    <!-- 5 -->
+    <button class="accordion-btn">La tecnología debe diseñarse para potenciar lo humano, no para reemplazarlo</button>
+    <div class="accordion-content">
+        <p><strong>Conclusión:</strong> Carr propone la “automatización complementaria”: ayudar, no reemplazar.</p>
+
+        <p><strong>Aplicación para la vida diaria:</strong><br>
+        • Usa tecnología como herramienta.<br>
+        • Prefiere apps que enseñan, no que te vuelven dependiente.<br>
+        • Practica habilidades manuales y cognitivas.</p>
+
+        <p><strong>Por qué es importante:</strong><br>
+        La tecnología debe hacernos más inteligentes y autónomos.</p>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    <p>&copy; Copyringth 2025. Diseñado por Luis Higuera &#124 Bogotá - Colombia</p>
+</footer>
+
+
+<script>
+    const buttons = document.querySelectorAll(".accordion-btn");
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+
+            // Cerrar otros acordeones
+            document.querySelectorAll(".accordion-content").forEach(section => {
+                if (section !== content) {
+                    section.style.display = "none";
+                }
+            });
+
+            // Abrir/cerrar el seleccionado
+            content.style.display =
+                content.style.display === "block" ? "none" : "block";
+        });
+    });
+</script>
+
+</body>
+</html>
